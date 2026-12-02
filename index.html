@@ -46,6 +46,8 @@ footer{margin-top:22px;font-size:.75rem;color:var(--mut);text-align:center}
 <div class="grid" id="grid"></div>
 <h3>Brecha vs. dólar oficial</h3>
 <div class="grid" id="brecha"></div>
+<h3>Resumen con IA</h3>
+<div class="card" id="ia">Cargando…</div>
 <h3>BCRA</h3>
 <div class="grid" id="bcra"></div>
 <div class="social">
@@ -189,6 +191,19 @@ function cargarBCRA(){
   el.innerHTML=h;
  }).catch(function(){el.innerHTML=tarjeta("BCRA","—","No se pudieron cargar los datos")});
 }
+
+
+/* ---------- Resumen con IA (generado y evaluado por Python en GitHub Actions) ---------- */
+function cargarIA(){
+ var el=document.getElementById("ia");
+ fetch("datos.json?"+Date.now()).then(function(r){return r.json()}).then(function(j){
+  if(!j.resumen_ia){el.innerHTML='<div class="sub">Todavía no hay un resumen aprobado por el evaluador.</div>';return}
+  var ev=j.evaluacion||{checks:[]};
+  var chk=ev.checks.map(function(c){return '<div class="sub"><span class="'+(c.ok?"up":"dn")+'">'+(c.ok?"✔":"✘")+'</span> '+c.nombre+'</div>'}).join("");
+  el.innerHTML='<div style="line-height:1.5">'+j.resumen_ia+'</div><div class="sub" style="margin-top:10px">Generado con '+j.modelo+' · '+new Date(j.actualizado).toLocaleString("es-AR")+'</div>'+chk;
+ }).catch(function(){el.innerHTML='<div class="sub">El resumen con IA todavía no está disponible.</div>'});
+}
+cargarIA();
 
 cargarBCRA();
 cargarPrev();
