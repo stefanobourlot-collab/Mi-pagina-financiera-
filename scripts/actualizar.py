@@ -11,7 +11,14 @@ SALIDA = os.path.join(os.path.dirname(__file__), "..", "datos.json")
 
 
 def get_json(url):
-    with urllib.request.urlopen(url, timeout=20) as r:
+    req = urllib.request.Request(
+        url,
+        headers={
+            "User-Agent": "Mozilla/5.0 (compatible; panel-financiero/1.0; +https://cotizarargentina.com)",
+            "Accept": "application/json",
+        },
+    )
+    with urllib.request.urlopen(req, timeout=20) as r:
         return json.load(r)
 
 
