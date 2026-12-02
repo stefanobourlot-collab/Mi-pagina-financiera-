@@ -71,8 +71,11 @@ def resumen_evaluado(datos):
 def main():
     datos = recolectar()
     resumen, ev = (None, None)
-    if os.environ.get("ANTHROPIC_API_KEY"):
-        resumen, ev = resumen_evaluado(datos)
+        if os.environ.get("ANTHROPIC_API_KEY"):
+        try:
+            resumen, ev = resumen_evaluado(datos)
+        except Exception as e:
+            print("No se pudo generar el resumen con IA:", e)
     salida = {
         "actualizado": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "datos": datos,
