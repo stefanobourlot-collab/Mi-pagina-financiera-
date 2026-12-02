@@ -70,8 +70,8 @@ def resumen_evaluado(datos):
 
 def main():
     datos = recolectar()
-    resumen, ev = (None, None)
-        if os.environ.get("ANTHROPIC_API_KEY"):
+    resumen, ev = None, None
+    if os.environ.get("ANTHROPIC_API_KEY"):
         try:
             resumen, ev = resumen_evaluado(datos)
         except Exception as e:
