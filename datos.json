@@ -1,0 +1,16 @@
+{
+  "actualizado": "2026-12-02T03:02:20+00:00",
+  "datos": {
+    "oficial": 1640,
+    "blue": 1665,
+    "mep": 1659.7,
+    "ccl": 1747.1,
+    "riesgo_pais": 985,
+    "brecha_blue_pct": 1.5,
+    "brecha_mep_pct": 1.2,
+    "brecha_ccl_pct": 6.5
+  },
+  "resumen_ia": null,
+  "evaluacion": null,
+  "modelo": "claude-haiku-5-5"
+}
