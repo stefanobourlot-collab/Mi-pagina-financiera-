@@ -6,18 +6,14 @@ from datetime import datetime, timezone
 
 from evaluador import evaluar
 
-MODELO = "claude-haiku-5-5"
+MODELO_GEMINI = "gemini-2.5-flash"
+MODELO_CLAUDE = "claude-haiku-5-5"
 SALIDA = os.path.join(os.path.dirname(__file__), "..", "datos.json")
+UA = "Mozilla/5.0 (compatible; panel-financiero/1.0; +https://cotizarargentina.com)"
 
 
 def get_json(url):
-    req = urllib.request.Request(
-        url,
-        headers={
-            "User-Agent": "Mozilla/5.0 (compatible; panel-financiero/1.0; +https://cotizarargentina.com)",
-            "Accept": "application/json",
-        },
-    )
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/json"})
     with urllib.request.urlopen(req, timeout=20) as r:
         return json.load(r)
 
@@ -38,27 +34,60 @@ def recolectar():
     return datos
 
 
-def generar_resumen(datos, feedback=""):
+def elegir_modelo():
+    """Gemini (gratis) si hay GEMINI_API_KEY; si no, Claude si hay ANTHROPIC_API_KEY."""
+    if os.environ.get("GEMINI_API_KEY"):
+        return MODELO_GEMINI
+    if os.environ.get("ANTHROPIC_API_KEY"):
+        return MODELO_CLAUDE
+    return None
+
+
+def pedir_gemini(prompt):
+    url = f"https://generativelanguage.googleapis.com/v1beta/models/{MODELO_GEMINI}:generateContent"
+    cuerpo = {
+        "contents": [{"parts": [{"text": prompt}]}],
+        "generationConfig": {"maxOutputTokens": 400, "thinkingConfig": {"thinkingBudget": 0}},
+    }
+    req = urllib.request.Request(
+        url,
+        data=json.dumps(cuerpo).encode("utf-8"),
+        headers={
+            "Content-Type": "application/json",
+            "x-goog-api-key": os.environ["GEMINI_API_KEY"],
+            "User-Agent": UA,
+        },
+    )
+    with urllib.request.urlopen(req, timeout=40) as r:
+        j = json.load(r)
+    return j["candidates"][0]["content"]["parts"][0]["text"].strip()
+
+
+def pedir_claude(prompt):
     import anthropic  # se importa acá para poder correr los tests sin la librería
 
+    cliente = anthropic.Anthropic()  # toma ANTHROPIC_API_KEY del entorno
+    r = cliente.messages.create(
+        model=MODELO_CLAUDE, max_tokens=300, messages=[{"role": "user", "content": prompt}]
+    )
+    return r.content[0].text.strip()
+
+
+def generar_resumen(datos, modelo, feedback=""):
     prompt = (
         "Escribí en español rioplatense un resumen neutral de 2 o 3 oraciones sobre "
         "estos datos del mercado argentino. Usá solo los números que te paso, sin "
         "inventar otros, y NO des recomendaciones de inversión.\n"
         f"Datos: {json.dumps(datos, ensure_ascii=False)}\n{feedback}"
     )
-    cliente = anthropic.Anthropic()  # toma ANTHROPIC_API_KEY del entorno
-    r = cliente.messages.create(
-        model=MODELO, max_tokens=300, messages=[{"role": "user", "content": prompt}]
-    )
-    return r.content[0].text.strip()
+    return pedir_gemini(prompt) if modelo == MODELO_GEMINI else pedir_claude(prompt)
 
 
-def resumen_evaluado(datos):
+def resumen_evaluado(datos, modelo):
     permitidos = [v for v in datos.values() if isinstance(v, (int, float))]
     feedback = ""
     for intento in range(2):  # un reintento si el evaluador rechaza
-        texto = generar_resumen(datos, feedback)
+        texto = generar_resumen(datos, modelo, feedback)
         ev = evaluar(texto, permitidos)
         if ev["aprobado"]:
             return texto, ev
@@ -70,10 +99,11 @@ def resumen_evaluado(datos):
 
 def main():
     datos = recolectar()
+    modelo = elegir_modelo()
     resumen, ev = None, None
-    if os.environ.get("ANTHROPIC_API_KEY"):
+    if modelo:
         try:
-            resumen, ev = resumen_evaluado(datos)
+            resumen, ev = resumen_evaluado(datos, modelo)
         except Exception as e:
             print("No se pudo generar el resumen con IA:", e)
     salida = {
@@ -81,7 +111,7 @@ def main():
         "datos": datos,
         "resumen_ia": resumen,
         "evaluacion": ev,
-        "modelo": MODELO,
+        "modelo": modelo,
     }
     with open(SALIDA, "w", encoding="utf-8") as f:
         json.dump(salida, f, ensure_ascii=False, indent=2)
