@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-03T02:30:25+00:00",
+  "actualizado": "2026-12-03T13:12:07+00:00",
   "datos": {
     "oficial": 1640,
     "blue": 1670,
@@ -10,7 +10,7 @@
     "brecha_mep_pct": 1.2,
     "brecha_ccl_pct": 6.8
   },
-  "resumen_ia": "El dólar oficial cotiza a 1640 pesos, mientras que el blue se ubica en 1670 pesos, lo que representa una brecha del 1,8 por ciento. Por su parte, el dólar MEP opera a 1659,5 pesos con una brecha del 1,2 por ciento y el contado con liquidación alcanza los 1750,7 pesos, registrando una brecha del 6,8 por ciento. En este contexto, el riesgo país se posiciona en 969 puntos básicos.",
+  "resumen_ia": "En la última rueda cambiaria en la Argentina, el dólar oficial cotizó a 1640 pesos, mientras que el blue operó a 1670 pesos, dejando una brecha del 1,8 por ciento. Por su parte, el MEP se ubicó en 1659,5 pesos con una diferencia del 1,2 por ciento y el contado con liquidación (CCL) llegó a 1750,7 pesos, registrando una brecha del 6,8 por ciento. En este mismo contexto económico, el índice de riesgo país se posicionó en 969 puntos básicos.",
   "evaluacion": {
     "aprobado": true,
     "checks": [
@@ -27,7 +27,7 @@
       {
         "nombre": "Largo máximo 600 caracteres",
         "ok": true,
-        "detalle": "380 caracteres"
+        "detalle": "442 caracteres"
       }
     ]
   },
