@@ -2,7 +2,7 @@
 
 Panel web con cotizaciones del dólar, riesgo país y datos del BCRA, más un **resumen generado por IA que se valida automáticamente antes de publicarse**.
 
-🌐 En vivo: https://cotizarargentina.com
+🌐 En vivo: https://cotizaargentina.com
 
 ## Qué hace
 
