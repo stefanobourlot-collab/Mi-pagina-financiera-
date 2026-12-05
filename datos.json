@@ -1,16 +1,16 @@
 {
-  "actualizado": "2026-12-04T19:40:10+00:00",
+  "actualizado": "2026-12-05T02:21:32+00:00",
   "datos": {
     "oficial": 1645,
     "blue": 1660,
-    "mep": 1656.5,
-    "ccl": 1749.7,
+    "mep": 1659.4,
+    "ccl": 1749.1,
     "riesgo_pais": 984,
     "brecha_blue_pct": 0.9,
-    "brecha_mep_pct": 0.7,
-    "brecha_ccl_pct": 6.4
+    "brecha_mep_pct": 0.9,
+    "brecha_ccl_pct": 6.3
   },
-  "resumen_ia": "En la plaza cambiaria local, el dólar oficial cotizó a 1645, mientras que el blue operó a 1660 con una brecha de 0,9%. Por su parte, los tipos de cambio financieros se ubicaron en 1656,5 para el MEP (brecha de 0,7%) y 1749,7 para el CCL (brecha de 6,4%), al tiempo que el riesgo país se situó en 984 puntos.",
+  "resumen_ia": "El dólar oficial cotiza a 1645, mientras que el dólar blue se ubica en 1660 con una brecha del 0,9%, la misma variación porcentual que presenta el dólar MEP en 1659,4. Por su parte, el dólar CCL registra un valor de 1749,1 con una brecha del 6,3%, al tiempo que el riesgo país se posiciona en 984 puntos.",
   "evaluacion": {
     "aprobado": true,
     "checks": [
@@ -27,7 +27,7 @@
       {
         "nombre": "Largo máximo 600 caracteres",
         "ok": true,
-        "detalle": "307 caracteres"
+        "detalle": "304 caracteres"
       }
     ]
   },
