@@ -2,14 +2,14 @@
 import json
 import os
 import urllib.request
-from datetime import datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 
 from evaluador import evaluar
 
 MODELO_GEMINI = "gemini-2.5-flash"
 MODELO_CLAUDE = "claude-haiku-5-5"
 SALIDA = os.path.join(os.path.dirname(__file__), "..", "datos.json")
-UA = "Mozilla/5.0 (compatible; panel-financiero/1.0; +https://cotizarargentina.com)"
+UA = "Mozilla/5.0 (compatible; panel-financiero/1.0; +https://cotizaargentina.com)"
 
 
 def get_json(url):
@@ -32,6 +32,36 @@ def recolectar():
     for k in ("blue", "mep", "ccl"):
         datos[f"brecha_{k}_pct"] = round((datos[k] / oficial - 1) * 100, 1)
     return datos
+
+
+DIAS_HISTORICO = 30
+BASE_AD = "https://api.argentinadatos.com/v1"
+
+
+def recortar(filas, campo, dias=DIAS_HISTORICO):
+    """Devuelve los últimos `dias` días de una serie como [[fecha, valor], ...] ordenada."""
+    limite = (date.today() - timedelta(days=dias)).isoformat()
+    puntos = [
+        [f["fecha"], f[campo]]
+        for f in filas
+        if f.get("fecha", "") >= limite and f.get(campo) is not None
+    ]
+    return sorted(puntos)
+
+
+def historico():
+    """Series de los últimos 30 días. Si una falla, se omite y las demás siguen."""
+    h = {}
+    for clave, casa in (("oficial", "oficial"), ("blue", "blue"), ("mep", "bolsa"), ("ccl", "contadoconliqui")):
+        try:
+            h[clave] = recortar(get_json(f"{BASE_AD}/cotizaciones/dolares/{casa}"), "venta")
+        except Exception as e:
+            print(f"No se pudo traer el histórico de {clave}:", e)
+    try:
+        h["riesgo_pais"] = recortar(get_json(f"{BASE_AD}/finanzas/indices/riesgo-pais"), "valor")
+    except Exception as e:
+        print("No se pudo traer el histórico de riesgo país:", e)
+    return h
 
 
 def elegir_modelo():
@@ -112,6 +142,7 @@ def main():
         "resumen_ia": resumen,
         "evaluacion": ev,
         "modelo": modelo,
+        "historico": historico(),
     }
     with open(SALIDA, "w", encoding="utf-8") as f:
         json.dump(salida, f, ensure_ascii=False, indent=2)
