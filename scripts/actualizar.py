@@ -107,7 +107,7 @@ def generar_resumen(datos, modelo, feedback=""):
     prompt = (
         "Escribí en español rioplatense un resumen neutral de 2 o 3 oraciones sobre "
         "estos datos del mercado argentino. Usá solo los números que te paso, sin "
-        "inventar otros, y NO des recomendaciones de inversión.\n"
+        "inventar otros, NO des recomendaciones de inversión y escribí como máximo 450 caracteres.\n"
         f"Datos: {json.dumps(datos, ensure_ascii=False)}\n{feedback}"
     )
     return pedir_gemini(prompt) if modelo == MODELO_GEMINI else pedir_claude(prompt)
@@ -121,6 +121,8 @@ def resumen_evaluado(datos, modelo):
         ev = evaluar(texto, permitidos)
         if ev["aprobado"]:
             return texto, ev
+        print("Resumen rechazado:", texto)
+        print("Motivo:", [c["detalle"] for c in ev["checks"] if not c["ok"]])
         feedback = "Tu intento anterior falló estos controles: " + "; ".join(
             c["detalle"] for c in ev["checks"] if not c["ok"]
         )
