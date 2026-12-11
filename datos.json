@@ -1,16 +1,16 @@
 {
-  "actualizado": "2026-12-10T01:22:53+00:00",
+  "actualizado": "2026-12-11T04:16:32+00:00",
   "datos": {
-    "oficial": 1650,
-    "blue": 1675,
-    "mep": 1674.4,
-    "ccl": 1755.2,
-    "riesgo_pais": 898,
-    "brecha_blue_pct": 1.5,
-    "brecha_mep_pct": 1.5,
-    "brecha_ccl_pct": 6.4
+    "oficial": 1655,
+    "blue": 1670,
+    "mep": 1659.1,
+    "ccl": 1756.3,
+    "riesgo_pais": 911,
+    "brecha_blue_pct": 0.9,
+    "brecha_mep_pct": 0.2,
+    "brecha_ccl_pct": 6.1
   },
-  "resumen_ia": "El dólar oficial cotiza a 1650 pesos y el blue a 1675 pesos, registrando una brecha del 1,5 por ciento. Por su parte, el MEP opera a 1674,4 pesos con igual diferencia, mientras que el CCL se ubica en 1755,2 pesos con una brecha del 6,4 por ciento. Finalmente, el riesgo país se sitúa en 898 puntos.",
+  "resumen_ia": "En el mercado argentino, el dólar oficial cotiza a 1655 y el blue a 1670, con una brecha del 0,9%. Por su parte, el MEP opera a 1659,1 (brecha de 0,2%) y el CCL a 1756,3 (brecha del 6,1%). En tanto, el riesgo país se ubica en los 911 puntos.",
   "evaluacion": {
     "aprobado": true,
     "checks": [
@@ -27,17 +27,13 @@
       {
         "nombre": "Largo máximo 600 caracteres",
         "ok": true,
-        "detalle": "298 caracteres"
+        "detalle": "241 caracteres"
       }
     ]
   },
   "modelo": "gemini-2.5-flash",
   "historico": {
     "oficial": [
-      [
-        "2026-11-10",
-        1570
-      ],
       [
         "2026-11-11",
         1570
@@ -149,13 +145,13 @@
       [
         "2026-12-08",
         1645
+      ],
+      [
+        "2026-12-09",
+        1650
       ]
     ],
     "blue": [
-      [
-        "2026-11-10",
-        1555
-      ],
       [
         "2026-11-11",
         1570
@@ -267,13 +263,13 @@
       [
         "2026-12-08",
         1660
+      ],
+      [
+        "2026-12-09",
+        1675
       ]
     ],
     "mep": [
-      [
-        "2026-11-10",
-        1587.9
-      ],
       [
         "2026-11-11",
         1578.3
@@ -385,13 +381,13 @@
       [
         "2026-12-08",
         1662.9
+      ],
+      [
+        "2026-12-09",
+        1674.4
       ]
     ],
     "ccl": [
-      [
-        "2026-11-10",
-        1664.9
-      ],
       [
         "2026-11-11",
         1664.9
@@ -503,13 +499,13 @@
       [
         "2026-12-08",
         1749.1
+      ],
+      [
+        "2026-12-09",
+        1755.2
       ]
     ],
     "riesgo_pais": [
-      [
-        "2026-11-10",
-        853
-      ],
       [
         "2026-11-11",
         852
@@ -589,6 +585,10 @@
       [
         "2026-12-08",
         898
+      ],
+      [
+        "2026-12-09",
+        911
       ]
     ]
   }
