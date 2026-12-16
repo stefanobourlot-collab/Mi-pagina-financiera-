@@ -1,16 +1,16 @@
 {
-  "actualizado": "2026-12-16T04:58:35+00:00",
+  "actualizado": "2026-12-16T20:12:37+00:00",
   "datos": {
-    "oficial": 1650,
-    "blue": 1705,
-    "mep": 1672.6,
-    "ccl": 1759.9,
-    "riesgo_pais": 971,
+    "oficial": 1645,
+    "blue": 1700,
+    "mep": 1653.6,
+    "ccl": 1746.3,
+    "riesgo_pais": 947,
     "brecha_blue_pct": 3.3,
-    "brecha_mep_pct": 1.4,
-    "brecha_ccl_pct": 6.7
+    "brecha_mep_pct": 0.5,
+    "brecha_ccl_pct": 6.2
   },
-  "resumen_ia": "En el mercado argentino, el dólar oficial cotiza a 1650 pesos, mientras que el blue se ubica en",
+  "resumen_ia": "El dólar oficial cotiza a 1645 pesos, mientras que el blue opera a 1700 con una brecha del 3,3%. Los financieros MEP y CCL se ubican en 1653,6 y 1746,3 pesos, registrando diferencias del 0,5% y 6,2% respectivamente. Por su parte, el riesgo país se sitúa en 947 puntos básicos.",
   "evaluacion": {
     "aprobado": true,
     "checks": [
@@ -27,7 +27,7 @@
       {
         "nombre": "Largo máximo 600 caracteres",
         "ok": true,
-        "detalle": "95 caracteres"
+        "detalle": "276 caracteres"
       }
     ]
   },
@@ -153,6 +153,10 @@
       [
         "2026-12-15",
         1655
+      ],
+      [
+        "2026-12-16",
+        1650
       ]
     ],
     "blue": [
@@ -274,6 +278,10 @@
       ],
       [
         "2026-12-15",
+        1705
+      ],
+      [
+        "2026-12-16",
         1705
       ]
     ],
@@ -397,6 +405,10 @@
       [
         "2026-12-15",
         1665.1
+      ],
+      [
+        "2026-12-16",
+        1672.6
       ]
     ],
     "ccl": [
@@ -519,6 +531,10 @@
       [
         "2026-12-15",
         1761.8
+      ],
+      [
+        "2026-12-16",
+        1759.9
       ]
     ],
     "riesgo_pais": [
@@ -605,6 +621,10 @@
       [
         "2026-12-14",
         971
+      ],
+      [
+        "2026-12-15",
+        947
       ]
     ]
   }
