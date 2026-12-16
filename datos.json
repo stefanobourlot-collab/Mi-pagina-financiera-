@@ -1,24 +1,39 @@
 {
-  "actualizado": "2026-12-15T08:25:34+00:00",
+  "actualizado": "2026-12-16T04:58:35+00:00",
   "datos": {
-    "oficial": 1655,
-    "blue": 1700,
-    "mep": 1672,
-    "ccl": 1764,
-    "riesgo_pais": 940,
-    "brecha_blue_pct": 2.7,
-    "brecha_mep_pct": 1.0,
-    "brecha_ccl_pct": 6.6
+    "oficial": 1650,
+    "blue": 1705,
+    "mep": 1672.6,
+    "ccl": 1759.9,
+    "riesgo_pais": 971,
+    "brecha_blue_pct": 3.3,
+    "brecha_mep_pct": 1.4,
+    "brecha_ccl_pct": 6.7
   },
-  "resumen_ia": null,
-  "evaluacion": null,
+  "resumen_ia": "En el mercado argentino, el dólar oficial cotiza a 1650 pesos, mientras que el blue se ubica en",
+  "evaluacion": {
+    "aprobado": true,
+    "checks": [
+      {
+        "nombre": "Los números coinciden con los datos",
+        "ok": true,
+        "detalle": "Todos verificados"
+      },
+      {
+        "nombre": "Sin recomendaciones de inversión",
+        "ok": true,
+        "detalle": "Ninguna"
+      },
+      {
+        "nombre": "Largo máximo 600 caracteres",
+        "ok": true,
+        "detalle": "95 caracteres"
+      }
+    ]
+  },
   "modelo": "gemini-2.5-flash",
   "historico": {
     "oficial": [
-      [
-        "2026-11-15",
-        1570
-      ],
       [
         "2026-11-16",
         1575
@@ -134,13 +149,13 @@
       [
         "2026-12-14",
         1655
+      ],
+      [
+        "2026-12-15",
+        1655
       ]
     ],
     "blue": [
-      [
-        "2026-11-15",
-        1575
-      ],
       [
         "2026-11-16",
         1600
@@ -256,13 +271,13 @@
       [
         "2026-12-14",
         1680
+      ],
+      [
+        "2026-12-15",
+        1705
       ]
     ],
     "mep": [
-      [
-        "2026-11-15",
-        1580.9
-      ],
       [
         "2026-11-16",
         1588.9
@@ -378,13 +393,13 @@
       [
         "2026-12-14",
         1665.4
+      ],
+      [
+        "2026-12-15",
+        1665.1
       ]
     ],
     "ccl": [
-      [
-        "2026-11-15",
-        1671.9
-      ],
       [
         "2026-11-16",
         1682.9
@@ -500,6 +515,10 @@
       [
         "2026-12-14",
         1761.2
+      ],
+      [
+        "2026-12-15",
+        1761.8
       ]
     ],
     "riesgo_pais": [
@@ -582,6 +601,10 @@
       [
         "2026-12-11",
         940
+      ],
+      [
+        "2026-12-14",
+        971
       ]
     ]
   }
