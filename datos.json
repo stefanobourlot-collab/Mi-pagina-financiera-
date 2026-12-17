@@ -1,16 +1,16 @@
 {
-  "actualizado": "2026-12-17T17:09:10+00:00",
+  "actualizado": "2026-12-17T21:55:03+00:00",
   "datos": {
     "oficial": 1645,
-    "blue": 1700,
-    "mep": 1648.8,
-    "ccl": 1739.1,
+    "blue": 1695,
+    "mep": 1678.5,
+    "ccl": 1746.7,
     "riesgo_pais": 877,
-    "brecha_blue_pct": 3.3,
-    "brecha_mep_pct": 0.2,
-    "brecha_ccl_pct": 5.7
+    "brecha_blue_pct": 3.0,
+    "brecha_mep_pct": 2.0,
+    "brecha_ccl_pct": 6.2
   },
-  "resumen_ia": "El mercado cambiario argentino registró al dólar oficial en 1645 pesos y al blue en 1700 pesos, con una brecha del 3,3 por ciento. Por su parte, el MEP operó a 1648,8 pesos con una diferencia del 0,2 por ciento, mientras que el CCL cotizó a 1739,1 pesos marcando una brecha del 5,7 por ciento. Finalmente, el riesgo país se ubicó en 877 puntos básicos.",
+  "resumen_ia": "En el mercado cambiario argentino, el dólar oficial cotiza a 1645 pesos, mientras que el blue se ubica en 1695 pesos con una brecha del 3,0%. Por su parte, el dólar MEP opera a 1678,5 pesos (brecha del 2,0%) y el contado con liquidación alcanza los 1746,7 pesos (brecha del 6,2%). En tanto, el riesgo país se sitúa en 877 puntos básicos.",
   "evaluacion": {
     "aprobado": true,
     "checks": [
@@ -27,7 +27,7 @@
       {
         "nombre": "Largo máximo 600 caracteres",
         "ok": true,
-        "detalle": "352 caracteres"
+        "detalle": "337 caracteres"
       }
     ]
   },
