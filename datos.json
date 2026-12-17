@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-16T20:12:37+00:00",
+  "actualizado": "2026-12-17T01:44:27+00:00",
   "datos": {
     "oficial": 1645,
     "blue": 1700,
@@ -10,7 +10,7 @@
     "brecha_mep_pct": 0.5,
     "brecha_ccl_pct": 6.2
   },
-  "resumen_ia": "El dólar oficial cotiza a 1645 pesos, mientras que el blue opera a 1700 con una brecha del 3,3%. Los financieros MEP y CCL se ubican en 1653,6 y 1746,3 pesos, registrando diferencias del 0,5% y 6,2% respectivamente. Por su parte, el riesgo país se sitúa en 947 puntos básicos.",
+  "resumen_ia": "El dólar oficial cotiza a 1645, mientras que el blue opera a 1700 con una brecha del 3,3%. Por su parte, el MEP se ubica en 1653,6 con un margen del 0,5% y el CCL llega a 1746,3 registrando una diferencia del 6,2%. En tanto, el riesgo país se sitúa en 947 puntos.",
   "evaluacion": {
     "aprobado": true,
     "checks": [
@@ -27,17 +27,13 @@
       {
         "nombre": "Largo máximo 600 caracteres",
         "ok": true,
-        "detalle": "276 caracteres"
+        "detalle": "263 caracteres"
       }
     ]
   },
   "modelo": "gemini-2.5-flash",
   "historico": {
     "oficial": [
-      [
-        "2026-11-16",
-        1575
-      ],
       [
         "2026-11-17",
         1575
@@ -161,10 +157,6 @@
     ],
     "blue": [
       [
-        "2026-11-16",
-        1600
-      ],
-      [
         "2026-11-17",
         1605
       ],
@@ -286,10 +278,6 @@
       ]
     ],
     "mep": [
-      [
-        "2026-11-16",
-        1588.9
-      ],
       [
         "2026-11-17",
         1603.3
@@ -413,10 +401,6 @@
     ],
     "ccl": [
       [
-        "2026-11-16",
-        1682.9
-      ],
-      [
         "2026-11-17",
         1697.2
       ],
@@ -538,10 +522,6 @@
       ]
     ],
     "riesgo_pais": [
-      [
-        "2026-11-16",
-        855
-      ],
       [
         "2026-11-17",
         854
