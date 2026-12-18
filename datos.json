@@ -1,36 +1,17 @@
 {
-  "actualizado": "2026-12-18T01:18:18+00:00",
+  "actualizado": "2026-12-18T16:39:52+00:00",
   "datos": {
-    "oficial": 1645,
-    "blue": 1695,
-    "mep": 1678.5,
+    "oficial": 1650,
+    "blue": 1690,
+    "mep": 1654.8,
     "ccl": 1746.7,
-    "riesgo_pais": 877,
-    "brecha_blue_pct": 3.0,
-    "brecha_mep_pct": 2.0,
-    "brecha_ccl_pct": 6.2
+    "riesgo_pais": 816,
+    "brecha_blue_pct": 2.4,
+    "brecha_mep_pct": 0.3,
+    "brecha_ccl_pct": 5.9
   },
-  "resumen_ia": "En la plaza cambiaria argentina, el dólar oficial cotizó a 1645 pesos y el blue se ubicó en 1695 pesos, registrando una brecha del 3,0%. Por su parte, los tipos financieros operaron a 1678,5 pesos para el MEP y 1746,7 pesos para el CCL, con brechas del 2,0% y 6,2% respectivamente. En tanto, el índice de riesgo país se situó en 877 puntos básicos.",
-  "evaluacion": {
-    "aprobado": true,
-    "checks": [
-      {
-        "nombre": "Los números coinciden con los datos",
-        "ok": true,
-        "detalle": "Todos verificados"
-      },
-      {
-        "nombre": "Sin recomendaciones de inversión",
-        "ok": true,
-        "detalle": "Ninguna"
-      },
-      {
-        "nombre": "Largo máximo 600 caracteres",
-        "ok": true,
-        "detalle": "348 caracteres"
-      }
-    ]
-  },
+  "resumen_ia": null,
+  "evaluacion": null,
   "modelo": "gemini-2.5-flash",
   "historico": {
     "oficial": [
@@ -148,6 +129,10 @@
       ],
       [
         "2026-12-16",
+        1645
+      ],
+      [
+        "2026-12-17",
         1645
       ]
     ],
@@ -267,6 +252,10 @@
       [
         "2026-12-16",
         1700
+      ],
+      [
+        "2026-12-17",
+        1695
       ]
     ],
     "mep": [
@@ -385,6 +374,10 @@
       [
         "2026-12-16",
         1653.6
+      ],
+      [
+        "2026-12-17",
+        1678.5
       ]
     ],
     "ccl": [
@@ -503,6 +496,10 @@
       [
         "2026-12-16",
         1746.3
+      ],
+      [
+        "2026-12-17",
+        1746.7
       ]
     ],
     "riesgo_pais": [
@@ -589,6 +586,10 @@
       [
         "2026-12-16",
         877
+      ],
+      [
+        "2026-12-17",
+        816
       ]
     ]
   }
