@@ -1,24 +1,39 @@
 {
-  "actualizado": "2026-12-18T16:39:52+00:00",
+  "actualizado": "2026-12-19T00:21:26+00:00",
   "datos": {
     "oficial": 1650,
     "blue": 1690,
-    "mep": 1654.8,
-    "ccl": 1746.7,
+    "mep": 1661.3,
+    "ccl": 1748.2,
     "riesgo_pais": 816,
     "brecha_blue_pct": 2.4,
-    "brecha_mep_pct": 0.3,
-    "brecha_ccl_pct": 5.9
+    "brecha_mep_pct": 0.7,
+    "brecha_ccl_pct": 6.0
   },
-  "resumen_ia": null,
-  "evaluacion": null,
+  "resumen_ia": "El dólar oficial cotiza a 1650, mientras que el blue se ubica en 1690 con una brecha del 2,4%. Por su parte, el MEP opera a 1661,3 con un 0,7% de diferencia y el CCL llega a 1748,2, registrando una brecha del 6,0%. En tanto, el riesgo país se sitúa en 816 puntos.",
+  "evaluacion": {
+    "aprobado": true,
+    "checks": [
+      {
+        "nombre": "Los números coinciden con los datos",
+        "ok": true,
+        "detalle": "Todos verificados"
+      },
+      {
+        "nombre": "Sin recomendaciones de inversión",
+        "ok": true,
+        "detalle": "Ninguna"
+      },
+      {
+        "nombre": "Largo máximo 600 caracteres",
+        "ok": true,
+        "detalle": "263 caracteres"
+      }
+    ]
+  },
   "modelo": "gemini-2.5-flash",
   "historico": {
     "oficial": [
-      [
-        "2026-11-18",
-        1580
-      ],
       [
         "2026-11-19",
         1585
@@ -138,10 +153,6 @@
     ],
     "blue": [
       [
-        "2026-11-18",
-        1630
-      ],
-      [
         "2026-11-19",
         1640
       ],
@@ -259,10 +270,6 @@
       ]
     ],
     "mep": [
-      [
-        "2026-11-18",
-        1628.8
-      ],
       [
         "2026-11-19",
         1649.8
@@ -382,10 +389,6 @@
     ],
     "ccl": [
       [
-        "2026-11-18",
-        1724.1
-      ],
-      [
         "2026-11-19",
         1748.2
       ],
@@ -503,10 +506,6 @@
       ]
     ],
     "riesgo_pais": [
-      [
-        "2026-11-18",
-        848
-      ],
       [
         "2026-11-19",
         931
