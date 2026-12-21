@@ -1,16 +1,16 @@
 {
-  "actualizado": "2026-12-19T00:21:26+00:00",
+  "actualizado": "2026-12-21T20:07:51+00:00",
   "datos": {
-    "oficial": 1650,
-    "blue": 1690,
-    "mep": 1661.3,
-    "ccl": 1748.2,
-    "riesgo_pais": 816,
-    "brecha_blue_pct": 2.4,
+    "oficial": 1655,
+    "blue": 1705,
+    "mep": 1665.8,
+    "ccl": 1754.3,
+    "riesgo_pais": 805,
+    "brecha_blue_pct": 3.0,
     "brecha_mep_pct": 0.7,
     "brecha_ccl_pct": 6.0
   },
-  "resumen_ia": "El dólar oficial cotiza a 1650, mientras que el blue se ubica en 1690 con una brecha del 2,4%. Por su parte, el MEP opera a 1661,3 con un 0,7% de diferencia y el CCL llega a 1748,2, registrando una brecha del 6,0%. En tanto, el riesgo país se sitúa en 816 puntos.",
+  "resumen_ia": "El mercado cambiario argentino registró al dólar oficial en 1655 y al blue en 1705, con una brecha del 3,0%. Por su parte, el MEP cotizó a 1665,8 (brecha del 0,7%) y el CCL a 1754,3 (brecha del 6,0%). En tanto, el riesgo país se ubicó en 805 puntos.",
   "evaluacion": {
     "aprobado": true,
     "checks": [
@@ -27,21 +27,13 @@
       {
         "nombre": "Largo máximo 600 caracteres",
         "ok": true,
-        "detalle": "263 caracteres"
+        "detalle": "249 caracteres"
       }
     ]
   },
   "modelo": "gemini-2.5-flash",
   "historico": {
     "oficial": [
-      [
-        "2026-11-19",
-        1585
-      ],
-      [
-        "2026-11-20",
-        1600
-      ],
       [
         "2026-11-21",
         1600
@@ -149,17 +141,21 @@
       [
         "2026-12-17",
         1645
+      ],
+      [
+        "2026-12-18",
+        1650
+      ],
+      [
+        "2026-12-19",
+        1650
+      ],
+      [
+        "2026-12-20",
+        1650
       ]
     ],
     "blue": [
-      [
-        "2026-11-19",
-        1640
-      ],
-      [
-        "2026-11-20",
-        1675
-      ],
       [
         "2026-11-21",
         1675
@@ -267,17 +263,21 @@
       [
         "2026-12-17",
         1695
+      ],
+      [
+        "2026-12-18",
+        1690
+      ],
+      [
+        "2026-12-19",
+        1690
+      ],
+      [
+        "2026-12-20",
+        1690
       ]
     ],
     "mep": [
-      [
-        "2026-11-19",
-        1649.8
-      ],
-      [
-        "2026-11-20",
-        1743.1
-      ],
       [
         "2026-11-21",
         1743.1
@@ -385,17 +385,21 @@
       [
         "2026-12-17",
         1678.5
+      ],
+      [
+        "2026-12-18",
+        1661.3
+      ],
+      [
+        "2026-12-19",
+        1661.3
+      ],
+      [
+        "2026-12-20",
+        1661.3
       ]
     ],
     "ccl": [
-      [
-        "2026-11-19",
-        1748.2
-      ],
-      [
-        "2026-11-20",
-        1806.2
-      ],
       [
         "2026-11-21",
         1806.2
@@ -503,17 +507,21 @@
       [
         "2026-12-17",
         1746.7
+      ],
+      [
+        "2026-12-18",
+        1748.2
+      ],
+      [
+        "2026-12-19",
+        1748.2
+      ],
+      [
+        "2026-12-20",
+        1748.2
       ]
     ],
     "riesgo_pais": [
-      [
-        "2026-11-19",
-        931
-      ],
-      [
-        "2026-11-20",
-        1070
-      ],
       [
         "2026-11-23",
         1035
@@ -589,6 +597,10 @@
       [
         "2026-12-17",
         816
+      ],
+      [
+        "2026-12-18",
+        805
       ]
     ]
   }
