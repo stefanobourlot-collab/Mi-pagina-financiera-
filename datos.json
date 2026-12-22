@@ -1,16 +1,16 @@
 {
-  "actualizado": "2026-12-21T20:07:51+00:00",
+  "actualizado": "2026-12-22T02:36:51+00:00",
   "datos": {
     "oficial": 1655,
     "blue": 1705,
-    "mep": 1665.8,
-    "ccl": 1754.3,
+    "mep": 1672.6,
+    "ccl": 1762.4,
     "riesgo_pais": 805,
     "brecha_blue_pct": 3.0,
-    "brecha_mep_pct": 0.7,
-    "brecha_ccl_pct": 6.0
+    "brecha_mep_pct": 1.1,
+    "brecha_ccl_pct": 6.5
   },
-  "resumen_ia": "El mercado cambiario argentino registró al dólar oficial en 1655 y al blue en 1705, con una brecha del 3,0%. Por su parte, el MEP cotizó a 1665,8 (brecha del 0,7%) y el CCL a 1754,3 (brecha del 6,0%). En tanto, el riesgo país se ubicó en 805 puntos.",
+  "resumen_ia": "En el mercado cambiario argentino, el",
   "evaluacion": {
     "aprobado": true,
     "checks": [
@@ -27,17 +27,13 @@
       {
         "nombre": "Largo máximo 600 caracteres",
         "ok": true,
-        "detalle": "249 caracteres"
+        "detalle": "37 caracteres"
       }
     ]
   },
   "modelo": "gemini-2.5-flash",
   "historico": {
     "oficial": [
-      [
-        "2026-11-21",
-        1600
-      ],
       [
         "2026-11-22",
         1600
@@ -157,10 +153,6 @@
     ],
     "blue": [
       [
-        "2026-11-21",
-        1675
-      ],
-      [
         "2026-11-22",
         1675
       ],
@@ -279,10 +271,6 @@
     ],
     "mep": [
       [
-        "2026-11-21",
-        1743.1
-      ],
-      [
         "2026-11-22",
         1743.1
       ],
@@ -400,10 +388,6 @@
       ]
     ],
     "ccl": [
-      [
-        "2026-11-21",
-        1806.2
-      ],
       [
         "2026-11-22",
         1806.2
