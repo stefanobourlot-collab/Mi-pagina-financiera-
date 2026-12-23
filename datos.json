@@ -1,16 +1,16 @@
 {
-  "actualizado": "2026-12-22T22:52:18+00:00",
+  "actualizado": "2026-12-23T17:47:34+00:00",
   "datos": {
     "oficial": 1655,
-    "blue": 1705,
-    "mep": 1673.7,
-    "ccl": 1757.6,
-    "riesgo_pais": 785,
-    "brecha_blue_pct": 3.0,
-    "brecha_mep_pct": 1.1,
-    "brecha_ccl_pct": 6.2
+    "blue": 1700,
+    "mep": 1664.5,
+    "ccl": 1754.4,
+    "riesgo_pais": 793,
+    "brecha_blue_pct": 2.7,
+    "brecha_mep_pct": 0.6,
+    "brecha_ccl_pct": 6.0
   },
-  "resumen_ia": "El dólar oficial cotizó a 1655 pesos y el blue a 1705, marcando una brecha del 3,0 por ciento. Por su parte, el MEP operó a 1673,7 pesos con un 1,1 de diferencia, mientras que el contado con liquidación llegó a 1757,6 pesos, registrando una brecha del 6,2. En este contexto cambiario, el riesgo país se ubicó en los 785 puntos.",
+  "resumen_ia": "El dólar oficial cotiza a 1655 pesos y el blue a 1700 pesos, marcando una brecha del 2,7 por ciento. Por su parte, el dólar MEP se ubica en 1664,5 pesos con una diferencia del 0,6 por ciento, mientras que el CCL alcanza los 1754,4 pesos y registra una brecha del 6 por ciento. En este contexto, el riesgo país se sitúa en 793 puntos.",
   "evaluacion": {
     "aprobado": true,
     "checks": [
@@ -27,17 +27,13 @@
       {
         "nombre": "Largo máximo 600 caracteres",
         "ok": true,
-        "detalle": "327 caracteres"
+        "detalle": "333 caracteres"
       }
     ]
   },
   "modelo": "gemini-2.5-flash",
   "historico": {
     "oficial": [
-      [
-        "2026-11-22",
-        1600
-      ],
       [
         "2026-11-23",
         1600
@@ -153,13 +149,13 @@
       [
         "2026-12-21",
         1655
+      ],
+      [
+        "2026-12-22",
+        1655
       ]
     ],
     "blue": [
-      [
-        "2026-11-22",
-        1675
-      ],
       [
         "2026-11-23",
         1675
@@ -275,13 +271,13 @@
       [
         "2026-12-21",
         1705
+      ],
+      [
+        "2026-12-22",
+        1705
       ]
     ],
     "mep": [
-      [
-        "2026-11-22",
-        1743.1
-      ],
       [
         "2026-11-23",
         1743.1
@@ -397,13 +393,13 @@
       [
         "2026-12-21",
         1672.6
+      ],
+      [
+        "2026-12-22",
+        1673.7
       ]
     ],
     "ccl": [
-      [
-        "2026-11-22",
-        1806.2
-      ],
       [
         "2026-11-23",
         1806.2
@@ -519,6 +515,10 @@
       [
         "2026-12-21",
         1762.4
+      ],
+      [
+        "2026-12-22",
+        1757.6
       ]
     ],
     "riesgo_pais": [
@@ -605,6 +605,10 @@
       [
         "2026-12-21",
         785
+      ],
+      [
+        "2026-12-22",
+        793
       ]
     ]
   }
