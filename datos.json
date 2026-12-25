@@ -1,16 +1,16 @@
 {
-  "actualizado": "2026-12-24T22:37:46+00:00",
+  "actualizado": "2026-12-25T17:33:13+00:00",
   "datos": {
     "oficial": 1655,
     "blue": 1705,
     "mep": 1928.8,
     "ccl": 1751.3,
-    "riesgo_pais": 792,
+    "riesgo_pais": 791,
     "brecha_blue_pct": 3.0,
     "brecha_mep_pct": 16.5,
     "brecha_ccl_pct": 5.8
   },
-  "resumen_ia": "El dólar oficial cotiza a 1655 y el blue a 1705, con una brecha del 3,0%. Por su parte, el MEP opera a 1928,8 con una diferencia del 16,5% y el CCL a 1751,3, marcando una brecha del 5,8%. Además, el riesgo país se ubica en 792 puntos.",
+  "resumen_ia": "El dólar oficial cotiza a 1655 y el blue a",
   "evaluacion": {
     "aprobado": true,
     "checks": [
@@ -27,7 +27,7 @@
       {
         "nombre": "Largo máximo 600 caracteres",
         "ok": true,
-        "detalle": "234 caracteres"
+        "detalle": "42 caracteres"
       }
     ]
   },
@@ -35,10 +35,6 @@
   "historico": {
     "oficial": [
       [
-        "2026-11-24",
-        1615
-      ],
-      [
         "2026-11-25",
         1630
       ],
@@ -152,15 +148,15 @@
       ],
       [
         "2026-12-23",
+        1655
+      ],
+      [
+        "2026-12-24",
         1655
       ]
     ],
     "blue": [
       [
-        "2026-11-24",
-        1700
-      ],
-      [
         "2026-11-25",
         1710
       ],
@@ -275,13 +271,13 @@
       [
         "2026-12-23",
         1705
+      ],
+      [
+        "2026-12-24",
+        1705
       ]
     ],
     "mep": [
-      [
-        "2026-11-24",
-        1695.1
-      ],
       [
         "2026-11-25",
         1688.7
@@ -397,13 +393,13 @@
       [
         "2026-12-23",
         1663.1
+      ],
+      [
+        "2026-12-24",
+        1928.8
       ]
     ],
     "ccl": [
-      [
-        "2026-11-24",
-        1797.1
-      ],
       [
         "2026-11-25",
         1767.9
@@ -519,13 +515,13 @@
       [
         "2026-12-23",
         1751.3
+      ],
+      [
+        "2026-12-24",
+        1751.3
       ]
     ],
     "riesgo_pais": [
-      [
-        "2026-11-24",
-        1094
-      ],
       [
         "2026-11-25",
         1067
@@ -609,6 +605,10 @@
       [
         "2026-12-23",
         792
+      ],
+      [
+        "2026-12-24",
+        791
       ]
     ]
   }
