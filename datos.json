@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-25T17:33:13+00:00",
+  "actualizado": "2026-12-25T22:38:27+00:00",
   "datos": {
     "oficial": 1655,
     "blue": 1705,
@@ -10,7 +10,7 @@
     "brecha_mep_pct": 16.5,
     "brecha_ccl_pct": 5.8
   },
-  "resumen_ia": "El dólar oficial cotiza a 1655 y el blue a",
+  "resumen_ia": "En el mercado cambiario argentino, el dólar oficial cotiza a 1655 pesos, mientras que el blue se ubica en 1705, con una brecha del 3 por ciento. Por su parte, los tipos de cambio financiero operan a 1928,8 pesos para el MEP y 1751,3 para el CCL, registrando brechas del 16,5 y 5,8 por ciento respectivamente. Finalmente, el riesgo país se sitúa en 791 puntos.",
   "evaluacion": {
     "aprobado": true,
     "checks": [
@@ -27,7 +27,7 @@
       {
         "nombre": "Largo máximo 600 caracteres",
         "ok": true,
-        "detalle": "42 caracteres"
+        "detalle": "359 caracteres"
       }
     ]
   },
