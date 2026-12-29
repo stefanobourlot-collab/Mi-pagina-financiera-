@@ -1,23 +1,23 @@
 {
-  "actualizado": "2026-12-29T04:09:59+00:00",
+  "actualizado": "2026-12-29T18:40:06+00:00",
   "datos": {
     "oficial": 1655,
     "blue": 1720,
-    "mep": 1652,
-    "ccl": 1743.5,
+    "mep": 1648.5,
+    "ccl": 1741,
     "riesgo_pais": 791,
     "brecha_blue_pct": 3.9,
-    "brecha_mep_pct": -0.2,
-    "brecha_ccl_pct": 5.3
+    "brecha_mep_pct": -0.4,
+    "brecha_ccl_pct": 5.2
   },
-  "resumen_ia": "El dó",
+  "resumen_ia": null,
   "evaluacion": {
-    "aprobado": true,
+    "aprobado": false,
     "checks": [
       {
         "nombre": "Los números coinciden con los datos",
-        "ok": true,
-        "detalle": "Todos verificados"
+        "ok": false,
+        "detalle": "No verificados: [39.0, 16485.0, 4.0, 52.0]"
       },
       {
         "nombre": "Sin recomendaciones de inversión",
@@ -27,7 +27,7 @@
       {
         "nombre": "Largo máximo 600 caracteres",
         "ok": true,
-        "detalle": "5 caracteres"
+        "detalle": "304 caracteres"
       }
     ]
   },
@@ -149,6 +149,10 @@
       [
         "2026-12-27",
         1655
+      ],
+      [
+        "2026-12-28",
+        1655
       ]
     ],
     "blue": [
@@ -267,6 +271,10 @@
       [
         "2026-12-27",
         1705
+      ],
+      [
+        "2026-12-28",
+        1720
       ]
     ],
     "mep": [
@@ -385,6 +393,10 @@
       [
         "2026-12-27",
         1664.79
+      ],
+      [
+        "2026-12-28",
+        1652
       ]
     ],
     "ccl": [
@@ -503,6 +515,10 @@
       [
         "2026-12-27",
         1751.3
+      ],
+      [
+        "2026-12-28",
+        1743.5
       ]
     ],
     "riesgo_pais": [
