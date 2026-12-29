@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-28T21:25:23+00:00",
+  "actualizado": "2026-12-29T04:09:59+00:00",
   "datos": {
     "oficial": 1655,
     "blue": 1720,
@@ -10,7 +10,7 @@
     "brecha_mep_pct": -0.2,
     "brecha_ccl_pct": 5.3
   },
-  "resumen_ia": "El mercado cambiario argentino registró al oficial a 1655 y al blue en 1720, con una brecha del 3,9%. Por su parte, el dólar MEP operó a 1652, mientras que el CCL cotizó a 1743,5 con una brecha del 5,3%. Además, el riesgo país se ubicó en 791 puntos.",
+  "resumen_ia": "El dó",
   "evaluacion": {
     "aprobado": true,
     "checks": [
@@ -27,17 +27,13 @@
       {
         "nombre": "Largo máximo 600 caracteres",
         "ok": true,
-        "detalle": "250 caracteres"
+        "detalle": "5 caracteres"
       }
     ]
   },
   "modelo": "gemini-2.5-flash",
   "historico": {
     "oficial": [
-      [
-        "2026-11-28",
-        1625
-      ],
       [
         "2026-11-29",
         1625
@@ -157,10 +153,6 @@
     ],
     "blue": [
       [
-        "2026-11-28",
-        1695
-      ],
-      [
         "2026-11-29",
         1695
       ],
@@ -279,10 +271,6 @@
     ],
     "mep": [
       [
-        "2026-11-28",
-        1661.9
-      ],
-      [
         "2026-11-29",
         1661.9
       ],
@@ -400,10 +388,6 @@
       ]
     ],
     "ccl": [
-      [
-        "2026-11-28",
-        1751.3
-      ],
       [
         "2026-11-29",
         1751.3
