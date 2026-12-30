@@ -1,36 +1,17 @@
 {
-  "actualizado": "2026-12-30T00:17:14+00:00",
+  "actualizado": "2026-12-30T18:20:29+00:00",
   "datos": {
     "oficial": 1655,
-    "blue": 1720,
-    "mep": 1652.7,
-    "ccl": 1741.1,
-    "riesgo_pais": 791,
-    "brecha_blue_pct": 3.9,
-    "brecha_mep_pct": -0.1,
-    "brecha_ccl_pct": 5.2
+    "blue": 1715,
+    "mep": 1658.8,
+    "ccl": 1745.4,
+    "riesgo_pais": 803,
+    "brecha_blue_pct": 3.6,
+    "brecha_mep_pct": 0.2,
+    "brecha_ccl_pct": 5.5
   },
   "resumen_ia": null,
-  "evaluacion": {
-    "aprobado": false,
-    "checks": [
-      {
-        "nombre": "Los números coinciden con los datos",
-        "ok": false,
-        "detalle": "No verificados: [0.1]"
-      },
-      {
-        "nombre": "Sin recomendaciones de inversión",
-        "ok": true,
-        "detalle": "Ninguna"
-      },
-      {
-        "nombre": "Largo máximo 600 caracteres",
-        "ok": true,
-        "detalle": "296 caracteres"
-      }
-    ]
-  },
+  "evaluacion": null,
   "modelo": "gemini-2.5-flash",
   "historico": {
     "oficial": [
@@ -148,6 +129,10 @@
       ],
       [
         "2026-12-28",
+        1655
+      ],
+      [
+        "2026-12-29",
         1655
       ]
     ],
@@ -267,6 +252,10 @@
       [
         "2026-12-28",
         1720
+      ],
+      [
+        "2026-12-29",
+        1720
       ]
     ],
     "mep": [
@@ -385,6 +374,10 @@
       [
         "2026-12-28",
         1652
+      ],
+      [
+        "2026-12-29",
+        1652.7
       ]
     ],
     "ccl": [
@@ -503,6 +496,10 @@
       [
         "2026-12-28",
         1743.5
+      ],
+      [
+        "2026-12-29",
+        1741.1
       ]
     ],
     "riesgo_pais": [
@@ -585,6 +582,14 @@
       [
         "2026-12-25",
         791
+      ],
+      [
+        "2026-12-28",
+        794
+      ],
+      [
+        "2026-12-29",
+        803
       ]
     ]
   }
