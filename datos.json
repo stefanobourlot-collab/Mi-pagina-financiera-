@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-31T18:31:18+00:00",
+  "actualizado": "2027-01-01T00:09:15+00:00",
   "datos": {
     "oficial": 1655,
     "blue": 1715,
@@ -10,7 +10,7 @@
     "brecha_mep_pct": 0.8,
     "brecha_ccl_pct": 5.8
   },
-  "resumen_ia": "El dólar oficial cotizó a 1655 y el blue a 1715, con una brecha del 3,6%. Por su parte, el MEP operó a 1667,5 (brecha de 0,8%) y el CCL a 1750,6 (brecha de 5,8%). En tanto, el riesgo país se ubicó en 801 puntos.",
+  "resumen_ia": "El dólar oficial cotiza a 1655 y el blue a 1715, con una brecha del 3,6%. Por su parte, el MEP operó a 1667,5 (brecha de 0,8%) y el CCL a 1750,6 (brecha de 5,8%). En tanto, el riesgo país se ubicó en 801 puntos.",
   "evaluacion": {
     "aprobado": true,
     "checks": [
@@ -34,10 +34,6 @@
   "modelo": "gemini-2.5-flash",
   "historico": {
     "oficial": [
-      [
-        "2026-12-01",
-        1645
-      ],
       [
         "2026-12-02",
         1645
@@ -157,10 +153,6 @@
     ],
     "blue": [
       [
-        "2026-12-01",
-        1670
-      ],
-      [
         "2026-12-02",
         1665
       ],
@@ -278,10 +270,6 @@
       ]
     ],
     "mep": [
-      [
-        "2026-12-01",
-        1653.5
-      ],
       [
         "2026-12-02",
         1662.3
@@ -401,10 +389,6 @@
     ],
     "ccl": [
       [
-        "2026-12-01",
-        1742.9
-      ],
-      [
         "2026-12-02",
         1750.6
       ],
@@ -522,10 +506,6 @@
       ]
     ],
     "riesgo_pais": [
-      [
-        "2026-12-01",
-        969
-      ],
       [
         "2026-12-02",
         996
